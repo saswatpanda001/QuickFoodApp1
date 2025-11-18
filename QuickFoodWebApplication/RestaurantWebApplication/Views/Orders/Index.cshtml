@@ -1,0 +1,50 @@
+﻿@model IEnumerable<RestaurantWebApplication.Models.Order>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<div class="container mx-auto px-4 py-8">
+    <!-- Title Section -->
+    <h1 class="text-4xl font-bold text-blue-600 mb-6">Order List</h1>
+
+    <!-- Create Button -->
+    <a asp-action="Create" class="mb-6 inline-block bg-green-500 text-white px-6 py-2 rounded-lg hover:bg-green-600">
+        + Create New Order
+    </a>
+
+    <!-- Orders Table -->
+    <div class="overflow-x-auto">
+        <table class="min-w-full border border-gray-300 shadow-lg rounded-lg">
+            <thead class="bg-gray-200">
+                <tr>
+                    <th class="py-3 px-4 text-left text-gray-700 font-semibold">@Html.DisplayNameFor(model => model.Quantity)</th>
+                    <th class="py-3 px-4 text-left text-gray-700 font-semibold">@Html.DisplayNameFor(model => model.TotalPrice)</th>
+                    <th class="py-3 px-4 text-left text-gray-700 font-semibold">@Html.DisplayNameFor(model => model.OrderStatus)</th>
+                    <th class="py-3 px-4 text-left text-gray-700 font-semibold">@Html.DisplayNameFor(model => model.OrderDate)</th>
+                    <th class="py-3 px-4 text-left text-gray-700 font-semibold">@Html.DisplayNameFor(model => model.Food)</th>
+                    <th class="py-3 px-4 text-left text-gray-700 font-semibold">@Html.DisplayNameFor(model => model.User)</th>
+                    <th class="py-3 px-4 text-center text-gray-700 font-semibold">Actions</th>
+                </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-300">
+                @foreach (var item in Model)
+                {
+                    <tr class="hover:bg-gray-100 transition duration-300">
+                        <td class="py-3 px-4">@Html.DisplayFor(modelItem => item.Quantity)</td>
+                        <td class="py-3 px-4">@Html.DisplayFor(modelItem => item.TotalPrice)</td>
+                        <td class="py-3 px-4">@Html.DisplayFor(modelItem => item.OrderStatus)</td>
+                        <td class="py-3 px-4">@Html.DisplayFor(modelItem => item.OrderDate)</td>
+                        <td class="py-3 px-4">@Html.DisplayFor(modelItem => item.Food.FoodId)</td>
+                        <td class="py-3 px-4">@Html.DisplayFor(modelItem => item.User.UserId)</td>
+                        <td class="py-3 px-4 text-center">
+                            <a asp-action="Edit" asp-route-id="@item.OrderId" class="text-blue-500 hover:text-blue-700">Edit</a> |
+                            <a asp-action="Details" asp-route-id="@item.OrderId" class="text-green-500 hover:text-green-700">Details</a> |
+                            <a asp-action="Delete" asp-route-id="@item.OrderId" class="text-red-500 hover:text-red-700">Delete</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

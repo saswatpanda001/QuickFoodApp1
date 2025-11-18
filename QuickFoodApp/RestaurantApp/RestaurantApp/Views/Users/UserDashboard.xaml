@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RestaurantApp.Views.Users.UserDashboard">
+    <ContentPage.Content>
+        <StackLayout Padding="20" Spacing="15">
+
+            <!-- Logout Button -->
+            <Button Text="🏠 Logout" Clicked="OnLogoutClicked" 
+                BackgroundColor="Transparent" TextColor="Blue" 
+                HorizontalOptions="Start" FontAttributes="Bold"/>
+
+            <!-- User Greeting Card -->
+            <Frame BackgroundColor="White" CornerRadius="10" Padding="20" HasShadow="True">
+                <StackLayout Spacing="8" HorizontalOptions="Center">
+                    <Label x:Name="UserGreetingLabel" 
+                       FontSize="18" 
+                       TextColor="#333"
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center"/>
+
+                    <Label Text="Welcome to Food Express" 
+                       FontSize="26" 
+                       FontAttributes="Bold" 
+                       TextColor="#333" 
+                       HorizontalOptions="Center"/>
+
+                    <Label Text="Order your favorite meals easily!" 
+                       FontSize="16" 
+                       TextColor="Gray" 
+                       HorizontalOptions="Center"/>
+                </StackLayout>
+            </Frame>
+
+            <!-- Navigation Buttons -->
+            <StackLayout Orientation="Horizontal" Spacing="10" HorizontalOptions="Center">
+                <Button Text="Profile" 
+                    BackgroundColor="#FF9800"
+                    TextColor="White"
+                    CornerRadius="20"
+                    Padding="10,5"
+                    WidthRequest="100"
+                    Clicked="GoToProfile"/>
+
+                <Button Text="My Orders" 
+                    BackgroundColor="#FF9800"
+                    TextColor="White"
+                    CornerRadius="20"
+                    Padding="10,5"
+                    WidthRequest="150"
+                    Clicked="GoToOrders"/>
+            </StackLayout>
+
+            <Button Text="Browse Food Menu"
+                BackgroundColor="#2196F3"
+                TextColor="White"
+                FontSize="16"
+                CornerRadius="20"
+                HeightRequest="50"
+                HorizontalOptions="FillAndExpand"
+                Clicked="GoToMenu"/>
+
+          
+
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>

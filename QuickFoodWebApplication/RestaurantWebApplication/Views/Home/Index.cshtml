@@ -1,0 +1,72 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant Landing Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-orange-50 font-sans">
+    <!-- Navbar -->
+    <header class="bg-orange-500 text-white">
+        <nav class="container mx-auto flex justify-between items-center p-5">
+            <a href="#" class="text-3xl font-bold">🍽️ QuickFood</a>
+            <ul class="flex space-x-6">
+                <li><a href="#menu" class="hover:text-orange-200">Menu</a></li>
+                <li><a href="#about" class="hover:text-orange-200">About Us</a></li>
+                <li><a href="#contact" class="hover:text-orange-200">Contact</a></li>
+            </ul>
+            <a href="/Accounts/Login"> <button class="bg-white text-orange-500 px-4 py-2 rounded-full hover:bg-orange-600 hover:text-white">User</button> </a>
+            <a href="/Accounts/AdminLogin"> <button class="bg-white text-orange-500 px-4 py-2 rounded-full hover:bg-orange-600 hover:text-white">Admin</button> </a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative text-center py-24 bg-orange-400 text-white">
+        <h1 class="text-6xl font-extrabold">Delicious Food, Delivered to You!</h1>
+        <p class="mt-6 text-lg">Experience mouth-watering flavors with every bite.</p>
+        <button class="mt-8 bg-white text-orange-500 px-6 py-3 text-lg rounded-full hover:bg-orange-600 hover:text-white">Explore Menu</button>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-16 bg-white">
+        <h2 class="text-4xl text-center font-bold text-orange-500">Our Special Menu</h2>
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+            <div class="p-5 bg-orange-100 rounded-xl shadow-lg">
+                <h3 class="text-2xl font-bold">🍕 Margherita Pizza</h3>
+                <p class="mt-2">Fresh mozzarella, basil, and tomato sauce.</p>
+            </div>
+            <div class="p-5 bg-orange-100 rounded-xl shadow-lg">
+                <h3 class="text-2xl font-bold">🍔 Cheeseburger</h3>
+                <p class="mt-2">Juicy beef patty with cheddar and fresh veggies.</p>
+            </div>
+            <div class="p-5 bg-orange-100 rounded-xl shadow-lg">
+                <h3 class="text-2xl font-bold">🍝 Pasta Alfredo</h3>
+                <p class="mt-2">Creamy alfredo sauce with parmesan cheese.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-orange-50">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold text-orange-500">About Us</h2>
+            <p class="mt-6 max-w-xl mx-auto">At Foodie Heaven, we believe that great food brings people together. Our chefs use the freshest ingredients to craft delightful meals that satisfy every craving.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-orange-200">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold text-orange-700">Get in Touch</h2>
+            <p class="mt-4">Have questions or want to book a table? Contact us now!</p>
+            <button class="mt-6 bg-orange-500 text-white px-6 py-3 rounded-full hover:bg-orange-600">Contact Us</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-orange-500 text-white text-center py-6">
+        <p>&copy; 2024 Foodie Heaven. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

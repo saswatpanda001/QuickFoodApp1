@@ -1,0 +1,38 @@
+﻿@model IEnumerable<RestaurantWebApplication.Models.Food>
+@{
+    ViewData["Title"] = "Food Menu";
+}
+
+<div class="container mx-auto px-4 py-12">
+    <!-- Page Title -->
+    <h1 class="text-5xl font-extrabold text-gray-800 text-center mb-12">Our Delicious Food Menu</h1>
+
+    <!-- Food Grid Section -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+        @foreach (var food in Model)
+        {
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform duration-300">
+                <!-- Image Placeholder -->
+                <div class="bg-gray-200 h-52 flex items-center justify-center">
+                    <img src="~/images/food.png" alt="Your Image" class="h-full w-full object-cover" />
+                </div>
+
+                <!-- Food Details Section -->
+                <div class="p-6">
+                    <h2 class="text-2xl font-semibold text-gray-900 mb-2">@food.FoodName</h2>
+                    <p class="text-gray-600 mb-4">@food.Description</p>
+                    <p class="text-lg text-green-600 font-bold mb-2">$ @food.Price</p>
+                    <p class="text-sm @(food.Available ? "text-green-500" : "text-red-500") font-semibold">
+                        @(food.Available ? "Available" : "Not Available")
+                    </p>
+
+                    <!-- View Details Button -->
+                    <a href="@Url.Action("Details", "Menu", new { id = food.FoodId })"
+                       class="inline-block mt-6 bg-blue-500 text-white font-semibold py-2 px-6 rounded-full hover:bg-blue-600 transition duration-300">
+                        View Details
+                    </a>
+                </div>
+            </div>
+        }
+    </div>
+</div>

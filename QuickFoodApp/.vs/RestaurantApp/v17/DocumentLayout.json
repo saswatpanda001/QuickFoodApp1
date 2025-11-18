@@ -1,0 +1,637 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\admin\\manageuserpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\admin\\manageuserpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\admin\\userbulkdeletionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\admin\\userbulkdeletionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\services\\userserice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\services\\userserice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\users\\forgotpasswordpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\users\\forgotpasswordpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\users\\forgotpasswordpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\users\\forgotpasswordpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\users\\foodlistpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\users\\foodlistpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\admin\\managefooddetailpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\admin\\managefooddetailpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\admin\\managefoodpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\admin\\managefoodpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\admin\\manageuserdetailpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\admin\\manageuserdetailpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\admin\\managefooddetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\admin\\managefooddetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\admin\\bulkorderdeletion.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\admin\\bulkorderdeletion.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\admin\\managefoodpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\admin\\managefoodpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\admin\\bulkorderdeletion.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\admin\\bulkorderdeletion.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\users\\userloginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\users\\userloginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\users\\userloginpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\users\\userloginpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\admin\\admindashboardpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\admin\\admindashboardpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\admin\\adminlogin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\admin\\adminlogin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\admin\\adminlogin.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\admin\\adminlogin.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\admin\\admindashboardpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\admin\\admindashboardpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\users\\userdashboard.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\users\\userdashboard.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\admin\\manageuserpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\admin\\manageuserpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\admin\\userbulkdeletionpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\admin\\userbulkdeletionpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\users\\signuppage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\users\\signuppage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\users\\signuppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\users\\signuppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\users\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\users\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\admin\\manageuserdetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\admin\\manageuserdetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\app.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\app.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\appshell.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\appshell.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\users\\userdashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\users\\userdashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\aboutpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\aboutpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\aboutpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\aboutpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\users\\myorderspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\users\\myorderspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\users\\foodlistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\users\\foodlistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\users\\myorderspage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\users\\myorderspage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\views\\users\\profilepage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\views\\users\\profilepage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapp\\restaurantapp\\restaurantapp\\services\\foodservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6F07C2-8AB4-40CE-99E2-33D879DCCEB1}|RestaurantApp\\RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp\\services\\foodservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FoodListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\FoodListPage.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Users\\FoodListPage.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\FoodListPage.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Users\\FoodListPage.xaml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-17T17:35:19.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ForgotPasswordPage.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\ForgotPasswordPage.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Users\\ForgotPasswordPage.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\ForgotPasswordPage.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Users\\ForgotPasswordPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-17T18:53:32.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ForgotPasswordPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\ForgotPasswordPage.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Users\\ForgotPasswordPage.xaml.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\ForgotPasswordPage.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Users\\ForgotPasswordPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:35:07.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserSerice.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Services\\UserSerice.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Services\\UserSerice.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Services\\UserSerice.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Services\\UserSerice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:49:07.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserBulkDeletionPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\UserBulkDeletionPage.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Admin\\UserBulkDeletionPage.xaml.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\UserBulkDeletionPage.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Admin\\UserBulkDeletionPage.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:53:06.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ManageUserPage.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageUserPage.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageUserPage.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageUserPage.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageUserPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-17T17:52:09.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ManageFoodDetailPage.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageFoodDetailPage.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageFoodDetailPage.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageFoodDetailPage.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageFoodDetailPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-18T12:17:40.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ManageFoodPage.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageFoodPage.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageFoodPage.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageFoodPage.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageFoodPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-18T11:12:52.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ManageUserDetailPage.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageUserDetailPage.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageUserDetailPage.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageUserDetailPage.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageUserDetailPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-17T17:51:56.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ManageFoodDetailPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageFoodDetailPage.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageFoodDetailPage.xaml.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageFoodDetailPage.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageFoodDetailPage.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T18:24:03.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ManageFoodPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageFoodPage.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageFoodPage.xaml.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageFoodPage.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageFoodPage.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T18:24:08.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ManageUserPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageUserPage.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageUserPage.xaml.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageUserPage.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageUserPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:51:19.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdminDashboardPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\AdminDashboardPage.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Admin\\AdminDashboardPage.xaml.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\AdminDashboardPage.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Admin\\AdminDashboardPage.xaml.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAcwKIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T18:22:53.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserLoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\UserLoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Users\\UserLoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\UserLoginPage.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Users\\UserLoginPage.xaml.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAADgvzoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T18:01:13.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BulkOrderDeletion.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\BulkOrderDeletion.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Admin\\BulkOrderDeletion.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\BulkOrderDeletion.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Admin\\BulkOrderDeletion.xaml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-18T11:05:14.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminLogin.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\AdminLogin.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Admin\\AdminLogin.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\AdminLogin.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Admin\\AdminLogin.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-17T17:41:47.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserLoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\UserLoginPage.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Users\\UserLoginPage.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\UserLoginPage.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Users\\UserLoginPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-17T17:29:56.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BulkOrderDeletion.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\BulkOrderDeletion.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Admin\\BulkOrderDeletion.xaml.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\BulkOrderDeletion.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Admin\\BulkOrderDeletion.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T18:23:28.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminLogin.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\AdminLogin.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Admin\\AdminLogin.xaml.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\AdminLogin.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Admin\\AdminLogin.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowEQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T18:23:10.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminDashboardPage.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\AdminDashboardPage.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Admin\\AdminDashboardPage.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\AdminDashboardPage.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Admin\\AdminDashboardPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-17T17:41:44.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserDashboard.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\UserDashboard.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Users\\UserDashboard.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\UserDashboard.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Users\\UserDashboard.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-17T17:39:18.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserBulkDeletionPage.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\UserBulkDeletionPage.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Admin\\UserBulkDeletionPage.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\UserBulkDeletionPage.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Admin\\UserBulkDeletionPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-17T18:24:27.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SignupPage.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\SignupPage.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Users\\SignupPage.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\SignupPage.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Users\\SignupPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-18T10:49:17.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SignupPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\SignupPage.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Users\\SignupPage.xaml.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\SignupPage.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Users\\SignupPage.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T18:01:00.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProfilePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\ProfilePage.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Users\\ProfilePage.xaml.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\ProfilePage.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Users\\ProfilePage.xaml.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAwwHAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:32:06.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\App.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T18:21:38.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\AppShell.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\AppShell.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\AppShell.xaml",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-17T18:21:24.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ManageUserDetailPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageUserDetailPage.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageUserDetailPage.xaml.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageUserDetailPage.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Admin\\ManageUserDetailPage.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:51:58.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AboutPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\AboutPage.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\AboutPage.xaml.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\AboutPage.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\AboutPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T18:20:43.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserDashboard.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\UserDashboard.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Users\\UserDashboard.xaml.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\UserDashboard.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Users\\UserDashboard.xaml.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwBkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:39:20.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\App.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\App.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\App.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-17T17:24:08.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AboutPage.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\AboutPage.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\AboutPage.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\AboutPage.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\AboutPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-17T17:24:37.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MyOrdersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\MyOrdersPage.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Users\\MyOrdersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\MyOrdersPage.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Users\\MyOrdersPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T18:00:47.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FoodListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\FoodListPage.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Users\\FoodListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\FoodListPage.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Users\\FoodListPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:35:21.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MyOrdersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\MyOrdersPage.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Users\\MyOrdersPage.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\MyOrdersPage.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Users\\MyOrdersPage.xaml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-17T17:40:20.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ProfilePage.xaml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\ProfilePage.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Views\\Users\\ProfilePage.xaml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Views\\Users\\ProfilePage.xaml",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Views\\Users\\ProfilePage.xaml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACEAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-17T17:31:49.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "FoodService.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Services\\FoodService.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp\\Services\\FoodService.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodApp\\RestaurantApp\\RestaurantApp\\Services\\FoodService.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp\\Services\\FoodService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:49:06.228Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RestaurantApp.Views.Admin.AdminDashboardPage"
+             Title="Admin Dashboard"
+             BackgroundColor="#F5F5F5">
+
+    <StackLayout Padding="20" Spacing="20">
+
+            <Button Text="🏠 Logout" Clicked="OnLogoutClicked" 
+        BackgroundColor="Transparent" TextColor="Blue" 
+        HorizontalOptions="Start" FontAttributes="Bold"/>
+        
+        
+        
+
+        <!-- Welcome Section -->
+        <Frame BackgroundColor="#6200EA" CornerRadius="15" Padding="20" Margin="0,10">
+            <Label Text="{Binding WelcomeMessage}" 
+                   FontSize="24" 
+                   TextColor="White" 
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+        </Frame>
+
+        <!-- Overview Section -->
+        <Grid HorizontalOptions="FillAndExpand" ColumnSpacing="15" RowSpacing="15">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="120"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Users Card -->
+            <Frame BackgroundColor="#03A9F4" CornerRadius="15" Padding="20" Grid.Column="0">
+                <StackLayout HorizontalOptions="Center">
+                    <Label Text="Users" TextColor="White" FontSize="16" FontAttributes="Bold"/>
+                    <Label Text="{Binding UserCount}" TextColor="White" FontSize="24"/>
+                </StackLayout>
+            </Frame>
+
+            <!-- Orders Card -->
+            <Frame BackgroundColor="#4CAF50" CornerRadius="15" Padding="20" Grid.Column="1">
+                <StackLayout HorizontalOptions="Center">
+                    <Label Text="Orders" TextColor="White" FontSize="16" FontAttributes="Bold"/>
+                    <Label Text="{Binding OrderCount}" TextColor="White" FontSize="24"/>
+                </StackLayout>
+            </Frame>
+
+            <!-- Foods Card -->
+            <Frame BackgroundColor="#FF9800" CornerRadius="15" Padding="20" Grid.Column="2">
+                <StackLayout HorizontalOptions="Center">
+                    <Label Text="Foods" TextColor="White" FontSize="16" FontAttributes="Bold"/>
+                    <Label Text="{Binding FoodCount}" TextColor="White" FontSize="24"/>
+                </StackLayout>
+            </Frame>
+        </Grid>
+
+        <!-- Action Buttons Section -->
+        <StackLayout Spacing="15" Margin="0,20">
+
+            <Button Text="Manage Users" 
+                    BackgroundColor="#007BFF" 
+                    TextColor="White" 
+                    FontSize="18"
+                    CornerRadius="25"
+                    HeightRequest="55"
+                    Clicked="ManageUsers" />
+
+            <Button Text="Manage Food" 
+                    BackgroundColor="#007BFF" 
+                    TextColor="White" 
+                    FontSize="18"
+                    CornerRadius="25"
+                    HeightRequest="55"
+                    Clicked="ManageFood"/>
+
+            <Button Text="Bulk Delete Orders" 
+                    BackgroundColor="#FF5252" 
+                    TextColor="White" 
+                    FontSize="18"
+                    CornerRadius="25"
+                    HeightRequest="55"
+                    Clicked="BulkDeleteOrdersClicked"/>
+
+            <Button Text="Bulk Delete Users" 
+                    BackgroundColor="#FF5252" 
+                    TextColor="White" 
+                    FontSize="18"
+                    CornerRadius="25"
+                    HeightRequest="55"
+                    Clicked="BulkDeleteUsersClicked"/>
+
+            <Button Text="Generate Report" 
+                    BackgroundColor="#4CAF50" 
+                    TextColor="White" 
+                    FontSize="18"
+                    CornerRadius="25"
+                    HeightRequest="55"
+                    Clicked="OnGenerateReportClicked"/>
+
+            <Button Text="Logout" 
+                BackgroundColor="#4CAF50" 
+                TextColor="White" 
+                FontSize="18"
+                CornerRadius="25"
+                HeightRequest="55"
+                Clicked="OnLogoutClicked"/>         
+
+
+        </StackLayout>
+
+    </StackLayout>
+</ContentPage>

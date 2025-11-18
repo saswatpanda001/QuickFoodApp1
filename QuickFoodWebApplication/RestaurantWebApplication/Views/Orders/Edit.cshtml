@@ -1,0 +1,112 @@
+﻿@model RestaurantWebApplication.Models.Order
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<div class="container mx-auto px-4 py-8">
+    <h1 class="text-4xl font-bold text-blue-600 mb-4">Edit Order</h1>
+
+    <div class="bg-white shadow-md rounded-lg p-6">
+        <h4 class="text-2xl font-semibold mb-4 text-gray-800">Order Information</h4>
+        <hr class="mb-6 border-gray-300">
+
+        <form asp-action="Edit" id="editForm" onsubmit="return validateForm()">
+            <div asp-validation-summary="ModelOnly" class="text-red-500 mb-4"></div>
+            <input type="hidden" asp-for="OrderId" />
+
+            <!-- User Selection -->
+            <div class="mb-4">
+                <label asp-for="UserId" class="block text-gray-700 font-bold mb-2">User</label>
+                <select asp-for="UserId" class="w-full p-3 border border-gray-300 rounded-lg" asp-items="ViewBag.UserId"></select>
+                <span asp-validation-for="UserId" class="text-red-500"></span>
+            </div>
+
+            <!-- Food Selection -->
+            <div class="mb-4">
+                <label asp-for="FoodId" class="block text-gray-700 font-bold mb-2">Food</label>
+                <select asp-for="FoodId" class="w-full p-3 border border-gray-300 rounded-lg" asp-items="ViewBag.FoodId"></select>
+                <span asp-validation-for="FoodId" class="text-red-500"></span>
+            </div>
+
+            <!-- Quantity -->
+            <div class="mb-4">
+                <label asp-for="Quantity" class="block text-gray-700 font-bold mb-2">Quantity</label>
+                <input asp-for="Quantity" class="w-full p-3 border border-gray-300 rounded-lg" id="quantity" />
+                <span asp-validation-for="Quantity" class="text-red-500"></span>
+            </div>
+
+            <!-- Total Price -->
+            <div class="mb-4">
+                <label asp-for="TotalPrice" class="block text-gray-700 font-bold mb-2">Total Price</label>
+                <input asp-for="TotalPrice" class="w-full p-3 border border-gray-300 rounded-lg" id="totalPrice" />
+                <span asp-validation-for="TotalPrice" class="text-red-500"></span>
+            </div>
+
+            <!-- Order Status -->
+            <div class="mb-4">
+                <label asp-for="OrderStatus" class="block text-gray-700 font-bold mb-2">Order Status</label>
+                <input asp-for="OrderStatus" class="w-full p-3 border border-gray-300 rounded-lg" id="orderStatus" />
+                <span asp-validation-for="OrderStatus" class="text-red-500"></span>
+            </div>
+
+            <!-- Order Date -->
+            <div class="mb-4">
+                <label asp-for="OrderDate" class="block text-gray-700 font-bold mb-2">Order Date</label>
+                <input asp-for="OrderDate" type="date" class="w-full p-3 border border-gray-300 rounded-lg" id="orderDate" />
+                <span asp-validation-for="OrderDate" class="text-red-500"></span>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="flex space-x-4">
+                <button type="submit" class="bg-blue-500 text-white font-semibold py-2 px-6 rounded-lg hover:bg-blue-600">
+                    Save
+                </button>
+                <a asp-action="Index" class="bg-gray-300 text-gray-800 font-semibold py-2 px-6 rounded-lg hover:bg-gray-400">
+                    Back to List
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+
+    <script>
+        function validateForm() {
+            let isValid = true;
+
+            const quantity = document.getElementById('quantity').value;
+            const totalPrice = document.getElementById('totalPrice').value;
+            const orderStatus = document.getElementById('orderStatus').value;
+            const orderDate = document.getElementById('orderDate').value;
+
+            // Quantity Validation
+            if (quantity === "" || quantity <= 0) {
+                alert('Quantity must be greater than 0');
+                isValid = false;
+            }
+
+            // Total Price Validation
+            if (totalPrice === "" || totalPrice <= 0) {
+                alert('Total Price must be a positive number');
+                isValid = false;
+            }
+
+            // Order Status Validation
+            if (!orderStatus.match(/^[a-zA-Z\s]*$/)) {
+                alert('Order Status must contain only letters');
+                isValid = false;
+            }
+
+            // Order Date Validation
+            if (!orderDate) {
+                alert('Please select a valid Order Date');
+                isValid = false;
+            }
+
+            return isValid;
+        }
+    </script>
+}

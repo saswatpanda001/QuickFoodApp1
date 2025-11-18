@@ -1,0 +1,107 @@
+﻿@model RestaurantWebApplication.Models.Food
+
+@{
+    ViewData["Title"] = "Create Food";
+}
+
+<div class="container mx-auto px-4 py-12">
+    <!-- Page Title -->
+    <h1 class="text-5xl font-extrabold text-gray-800 mb-8 text-center">Create Food Item</h1>
+
+    <!-- Food Form Section -->
+    <div class="max-w-lg mx-auto bg-white p-8 rounded-lg shadow-lg">
+        <h4 class="text-xl font-bold text-gray-700 mb-4">Food Details</h4>
+        <hr class="mb-6" />
+
+        <form asp-action="Create" id="foodForm" onsubmit="return validateForm()">
+            <div asp-validation-summary="ModelOnly" class="text-red-500 mb-4"></div>
+
+            <!-- Food Name -->
+            <div class="mb-4">
+                <label asp-for="FoodName" class="block text-gray-600 font-semibold mb-2">Food Name</label>
+                <input asp-for="FoodName" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-400" id="foodName" />
+                <span asp-validation-for="FoodName" class="text-red-500"></span>
+                <p class="text-red-500 text-sm mt-1" id="foodNameError"></p>
+            </div>
+
+            <!-- Description -->
+            <div class="mb-4">
+                <label asp-for="Description" class="block text-gray-600 font-semibold mb-2">Description</label>
+                <textarea asp-for="Description" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-400" id="description"></textarea>
+                <span asp-validation-for="Description" class="text-red-500"></span>
+                <p class="text-red-500 text-sm mt-1" id="descriptionError"></p>
+            </div>
+
+            <!-- Price -->
+            <div class="mb-4">
+                <label asp-for="Price" class="block text-gray-600 font-semibold mb-2">Price ($)</label>
+                <input asp-for="Price" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-400" id="price" />
+                <span asp-validation-for="Price" class="text-red-500"></span>
+                <p class="text-red-500 text-sm mt-1" id="priceError"></p>
+            </div>
+
+            <!-- Availability -->
+            <div class="mb-6">
+                <label class="inline-flex items-center">
+                    <input class="form-check-input h-5 w-5 text-blue-600 focus:ring-blue-500" asp-for="Available" />
+                    <span class="ml-2 text-gray-600">@Html.DisplayNameFor(model => model.Available)</span>
+                </label>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="flex space-x-4">
+                <input type="submit" value="Create" class="bg-blue-500 text-white py-2 px-6 rounded-lg hover:bg-blue-600 transition" />
+                <a asp-action="Index" class="bg-gray-500 text-white py-2 px-6 rounded-lg hover:bg-gray-600 transition">Back to List</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- Client-Side Validation Script -->
+<script>
+    function validateForm() {
+        let isValid = true;
+
+        // Reset previous errors
+        document.getElementById('foodNameError').innerText = '';
+        document.getElementById('descriptionError').innerText = '';
+        document.getElementById('priceError').innerText = '';
+
+        const foodName = document.getElementById('foodName').value.trim();
+        const description = document.getElementById('description').value.trim();
+        const price = document.getElementById('price').value.trim();
+
+        // Food Name Validation
+        if (foodName === '') {
+            document.getElementById('foodNameError').innerText = 'Food name is required.';
+            isValid = false;
+        } else if (foodName.length < 3) {
+            document.getElementById('foodNameError').innerText = 'Food name must be at least 3 characters long.';
+            isValid = false;
+        }
+
+        // Description Validation
+        if (description === '') {
+            document.getElementById('descriptionError').innerText = 'Description is required.';
+            isValid = false;
+        } else if (description.length < 10) {
+            document.getElementById('descriptionError').innerText = 'Description must be at least 10 characters long.';
+            isValid = false;
+        }
+
+        // Price Validation
+        if (price === '') {
+            document.getElementById('priceError').innerText = 'Price is required.';
+            isValid = false;
+        } else if (isNaN(price) || parseFloat(price) <= 0) {
+            document.getElementById('priceError').innerText = 'Please enter a valid price greater than 0.';
+            isValid = false;
+        }
+
+        return isValid;
+    }
+</script>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

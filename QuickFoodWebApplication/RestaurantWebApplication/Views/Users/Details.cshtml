@@ -1,0 +1,54 @@
+﻿@model RestaurantWebApplication.Models.User
+
+@{
+    ViewData["Title"] = "User Details";
+}
+
+<div class="container mx-auto px-4 py-8">
+    <h1 class="text-4xl font-bold text-blue-600 mb-6">User Details</h1>
+
+    <div class="bg-white p-6 rounded-lg shadow-md border border-gray-300">
+        <h4 class="text-2xl font-semibold text-gray-800 mb-4">User Information</h4>
+
+        <!-- User Details Section -->
+        <dl class="grid grid-cols-2 gap-4">
+            <div>
+            <dt class="font-bold text-gray-600">@Html.DisplayNameFor(model => model.Username)</dt>
+            <dd class="text-gray-800">@Html.DisplayFor(model => model.Username)</dd>
+    </div>
+    <div>
+        <dt class="font-bold text-gray-600">@Html.DisplayNameFor(model => model.Password)</dt>
+        <dd class="text-gray-800">@Html.DisplayFor(model => model.Password)</dd>
+    </div>
+    <div>
+        <dt class="font-bold text-gray-600">@Html.DisplayNameFor(model => model.Email)</dt>
+        <dd class="text-gray-800">@Html.DisplayFor(model => model.Email)</dd>
+    </div>
+    <div>
+        <dt class="font-bold text-gray-600">@Html.DisplayNameFor(model => model.PhoneNumber)</dt>
+        <dd class="text-gray-800">@Html.DisplayFor(model => model.PhoneNumber)</dd>
+    </div>
+    <div>
+        <dt class="font-bold text-gray-600">@Html.DisplayNameFor(model => model.CreatedAt)</dt>
+        <dd class="text-gray-800">@Html.DisplayFor(model => model.CreatedAt)</dd>
+    </div>
+    <div>
+        <dt class="font-bold text-gray-600">@Html.DisplayNameFor(model => model.Role)</dt>
+        <dd class="text-gray-800">@Html.DisplayFor(model => model.Role)</dd>
+    </div>
+    </dl>
+</div>
+
+<!-- Action Buttons -->
+<div class="mt-8 flex">
+    <a asp-action="Edit" asp-route-id="@Model.UserId"
+       class="bg-yellow-500 hover:bg-yellow-600 text-white font-semibold py-2 px-6 rounded-lg shadow-md transition-transform transform hover:scale-105">
+        Edit
+    </a>
+
+    <a asp-action="Index"
+       class="ml-4 bg-gray-500 hover:bg-gray-600 text-white font-semibold py-2 px-6 rounded-lg shadow-md transition-transform transform hover:scale-105">
+        Back to List
+    </a>
+</div>
+</div>

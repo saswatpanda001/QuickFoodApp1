@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RestaurantApp.Views.AboutPage"
+             xmlns:vm="clr-namespace:RestaurantApp.ViewModels"
+             Title="{Binding Title}">
+    <Grid>
+        <!-- Background Image -->
+        <Image Source="restaurant_logo.png"
+               Aspect="AspectFill"
+               Opacity="0.3" />
+
+        <!-- Main Content -->
+        <StackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="30">
+            <!-- Logo -->
+            <Image Source="rest_logo.png" WidthRequest="150" HeightRequest="150" />
+
+            <!-- Welcome Message -->
+            <Label Text="Welcome to QuickFood App" 
+                   FontSize="32" 
+                   FontAttributes="Bold"
+                   TextColor="#FF6347"
+                   HorizontalOptions="Center"/>
+
+            <Label Text="Discover the best flavors in town!" 
+                   FontSize="18" 
+                   TextColor="#333"
+                   HorizontalOptions="Center"/>
+
+            <!-- Call to Action Buttons -->
+            <Button Text="Admin" 
+                    BackgroundColor="#FF4500" 
+                    TextColor="White" 
+                    FontSize="18"
+                    CornerRadius="25"
+                    WidthRequest="250"
+                    HeightRequest="55"
+                    Clicked="OnAdminClicked"/>
+
+            <Button Text="User" 
+                    BackgroundColor="#32CD32" 
+                    TextColor="White" 
+                    FontSize="18"
+                    CornerRadius="25"
+                    WidthRequest="250"
+                    HeightRequest="55"
+                    Clicked="OnUserClicked"
+                    />
+
+      
+        </StackLayout>
+    </Grid>
+
+</ContentPage>

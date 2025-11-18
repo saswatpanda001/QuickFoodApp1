@@ -1,0 +1,63 @@
+﻿@model IEnumerable<RestaurantWebApplication.Models.Food>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<div class="container mx-auto p-8">
+    <!-- Page Header -->
+    <h1 class="text-5xl font-extrabold text-blue-600 mb-8 text-center">Food List</h1>
+
+    <!-- Create New Button -->
+    <div class="mb-4">
+        <a asp-action="Create" class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 transition">Create New</a>
+    </div>
+
+    <!-- Table Section -->
+    <div class="overflow-x-auto">
+        <table class="min-w-full bg-white border border-gray-200 rounded-lg shadow-lg">
+            <thead>
+                <tr class="bg-gray-100">
+                    <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">
+                        @Html.DisplayNameFor(model => model.FoodName)
+                    </th>
+                    <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">
+                        @Html.DisplayNameFor(model => model.Description)
+                    </th>
+                    <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">
+                        @Html.DisplayNameFor(model => model.Price)
+                    </th>
+                    <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">
+                        @Html.DisplayNameFor(model => model.Available)
+                    </th>
+                    <th class="px-6 py-3 text-center text-xs font-medium text-gray-600 uppercase tracking-wider">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr class="border-b hover:bg-gray-50 transition">
+                        <td class="px-6 py-4 text-gray-700">@Html.DisplayFor(modelItem => item.FoodName)</td>
+                        <td class="px-6 py-4 text-gray-600">@Html.DisplayFor(modelItem => item.Description)</td>
+                        <td class="px-6 py-4 text-gray-800 font-semibold">$@Html.DisplayFor(modelItem => item.Price)</td>
+                        <td class="px-6 py-4">
+                            @if (item.Available)
+                            {
+                                <span class="text-green-600 font-semibold">Available</span>
+                            }
+                            else
+                            {
+                                <span class="text-red-500 font-semibold">Not Available</span>
+                            }
+                        </td>
+                        <td class="px-6 py-4 text-center space-x-4">
+                            <a asp-action="Edit" asp-route-id="@item.FoodId" class="text-blue-500 hover:underline">Edit</a>
+                            <a asp-action="Details" asp-route-id="@item.FoodId" class="text-green-500 hover:underline">Details</a>
+                            <a asp-action="Delete" asp-route-id="@item.FoodId" class="text-red-500 hover:underline">Delete</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

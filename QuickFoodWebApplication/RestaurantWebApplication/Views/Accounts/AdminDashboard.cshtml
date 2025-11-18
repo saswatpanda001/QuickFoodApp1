@@ -1,0 +1,59 @@
+﻿@model IEnumerable<RestaurantWebApplication.Models.Order>
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="container mx-auto p-8">
+    <!-- Overview Section -->
+    <div class="grid grid-cols-3 gap-6 mb-8">
+        <div class="bg-blue-500 p-6 rounded-lg text-white">
+            <h3 class="text-2xl font-semibold">Total Foods</h3>
+            <p class="text-4xl">@ViewBag.TotalFoods</p>
+        </div>
+        <div class="bg-green-500 p-6 rounded-lg text-white">
+            <h3 class="text-2xl font-semibold">Total Orders</h3>
+            <p class="text-4xl">@ViewBag.TotalOrders</p>
+        </div>
+        <div class="bg-yellow-500 p-6 rounded-lg text-white">
+            <h3 class="text-2xl font-semibold">Total Users</h3>
+            <p class="text-4xl">@ViewBag.TotalUsers</p>
+        </div>
+    </div>
+
+    <!-- Recent Orders Section -->
+    <h2 class="text-3xl font-semibold mb-4">Recent Orders</h2>
+    <table class="min-w-full bg-white border border-gray-300">
+        <thead>
+            <tr>
+                <th class="py-2 px-4 border-b">Order ID</th>
+                <th class="py-2 px-4 border-b">User ID</th>
+                <th class="py-2 px-4 border-b">Food ID</th>
+                <th class="py-2 px-4 border-b">Quantity</th>
+                <th class="py-2 px-4 border-b">Total Price</th>
+                <th class="py-2 px-4 border-b">Status</th>
+                <th class="py-2 px-4 border-b">Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var order in Model)
+            {
+                <tr>
+                    <td class="py-2 px-4 border-b">@order.OrderId</td>
+                    <td class="py-2 px-4 border-b">@order.UserId</td>
+                    <td class="py-2 px-4 border-b">@order.FoodId</td>
+                    <td class="py-2 px-4 border-b">@order.Quantity</td>
+                    <td class="py-2 px-4 border-b">@order.TotalPrice</td>
+                    <td class="py-2 px-4 border-b">@order.OrderStatus</td>
+                    <td class="py-2 px-4 border-b">@order.OrderDate.ToShortDateString()</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <!-- Buttons Section -->
+    <div class="mt-8 flex gap-4">
+        <a href="/Foods" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Manage Foods</a>
+        <a href="/Users" class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700">Manage Users</a>
+        <a href="/Accounts/GenerateCsv" class="bg-yellow-600 text-white px-4 py-2 rounded hover:bg-yellow-700">Download CSV Report</a>
+    </div>
+</div>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RestaurantApp.Views.Admin.ManageUserDetailPage">
+    <ContentPage.Content>
+        <StackLayout Padding="20" Spacing="15">
+
+            <!-- Home Button -->
+            <Button Text="🏠 Home" Clicked="OnHomeClicked"
+                    BackgroundColor="Transparent" TextColor="Blue"
+                    HorizontalOptions="Start" FontAttributes="Bold"/>
+
+            <!-- Title -->
+            <Label Text="User Details" FontSize="24" FontAttributes="Bold" HorizontalOptions="Center"/>
+
+            <!-- User Details Form -->
+            <Entry x:Name="UsernameEntry" Placeholder="Username"/>
+            <Entry x:Name="EmailEntry" Placeholder="Email" Keyboard="Email"/>
+            <Entry x:Name="PhoneNumberEntry" Placeholder="Phone" Keyboard="Telephone"/>
+            <Entry x:Name="PasswordEntry" Placeholder="Password" IsPassword="True"/>
+
+            <!-- Role Picker -->
+            <Picker x:Name="RolePicker" Title="Select Role">
+                <Picker.Items>
+                    <x:String>User</x:String>
+                    <x:String>Admin</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <!-- Save Button -->
+            <Button Text="Save" BackgroundColor="#4CAF50" TextColor="White" Clicked="OnSaveClicked"/>
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>

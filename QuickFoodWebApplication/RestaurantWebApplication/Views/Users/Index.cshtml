@@ -1,0 +1,47 @@
+﻿@model IEnumerable<RestaurantWebApplication.Models.User>
+
+@{
+    ViewData["Title"] = "User List";
+}
+
+<div class="container mx-auto px-4 py-8">
+    <h1 class="text-4xl font-bold text-blue-600 mb-6">User Management</h1>
+
+    <p class="mb-4">
+        <a asp-action="Create" class="bg-green-600 text-white py-2 px-4 rounded-lg shadow-md hover:bg-green-700 transition-transform transform hover:scale-105">Create New User</a>
+    </p>
+
+    <div class="overflow-x-auto">
+        <table class="w-full table-auto border-collapse bg-white rounded-lg shadow-lg">
+            <thead>
+                <tr class="bg-gray-100 text-gray-700 text-sm uppercase leading-normal">
+                    <th class="py-3 px-6 text-left">@Html.DisplayNameFor(model => model.Username)</th>
+                    <th class="py-3 px-6 text-left">@Html.DisplayNameFor(model => model.Password)</th>
+                    <th class="py-3 px-6 text-left">@Html.DisplayNameFor(model => model.Email)</th>
+                    <th class="py-3 px-6 text-left">@Html.DisplayNameFor(model => model.PhoneNumber)</th>
+                    <th class="py-3 px-6 text-left">@Html.DisplayNameFor(model => model.CreatedAt)</th>
+                    <th class="py-3 px-6 text-left">@Html.DisplayNameFor(model => model.Role)</th>
+                    <th class="py-3 px-6 text-center">Actions</th>
+                </tr>
+            </thead>
+            <tbody class="text-gray-600 text-sm font-light">
+                @foreach (var item in Model)
+                {
+                    <tr class="border-b border-gray-200 hover:bg-gray-50">
+                        <td class="py-3 px-6">@Html.DisplayFor(modelItem => item.Username)</td>
+                        <td class="py-3 px-6">@Html.DisplayFor(modelItem => item.Password)</td>
+                        <td class="py-3 px-6">@Html.DisplayFor(modelItem => item.Email)</td>
+                        <td class="py-3 px-6">@Html.DisplayFor(modelItem => item.PhoneNumber)</td>
+                        <td class="py-3 px-6">@Html.DisplayFor(modelItem => item.CreatedAt)</td>
+                        <td class="py-3 px-6">@Html.DisplayFor(modelItem => item.Role)</td>
+                        <td class="py-3 px-6 text-center">
+                            <a asp-action="Edit" asp-route-id="@item.UserId" class="text-blue-500 hover:underline">Edit</a> |
+                            <a asp-action="Details" asp-route-id="@item.UserId" class="text-green-500 hover:underline">Details</a> |
+                            <a asp-action="Delete" asp-route-id="@item.UserId" class="text-red-500 hover:underline">Delete</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

@@ -1,0 +1,115 @@
+﻿@model RestaurantWebApplication.Models.Food
+@{
+    ViewData["Title"] = "Food Details";
+}
+
+<div class="container mx-auto px-4 py-8">
+    <!-- Food Details Section -->
+    <h1 class="text-4xl font-bold text-gray-800">@Model.FoodName</h1>
+    <p class="text-gray-600 mt-2">@Model.Description</p>
+    <p class="mt-4 text-green-600 font-bold text-xl">$ @Model.Price</p>
+    <p class="mt-2 text-sm @(Model.Available ? "text-green-500" : "text-red-500")">
+        @(Model.Available ? "✅ Available" : "❌ Not Available")
+    </p>
+
+    @if (Model.Available)
+    {
+        <!-- Quantity Selector with Real-time Calculation -->
+        <div class="mt-6 p-6 bg-gray-50 border rounded-lg shadow-lg">
+            <label class="block text-gray-700 font-semibold text-lg mb-2">Quantity:</label>
+            <div class="flex items-center">
+                <button id="decreaseBtn" class="bg-gray-300 text-gray-700 px-4 py-2 rounded-l focus:outline-none hover:bg-gray-400">-</button>
+                <input type="number" id="quantity" value="1" min="1" class="w-16 text-center border border-gray-300">
+                <button id="increaseBtn" class="bg-gray-300 text-gray-700 px-4 py-2 rounded-r focus:outline-none hover:bg-gray-400">+</button>
+            </div>
+            <p class="mt-4 text-gray-600 text-lg">Total Price: $ <span id="totalPrice">@Model.Price</span></p>
+        </div>
+
+        <!-- Book Order Button to Trigger Modal -->
+        <button onclick="openModal()" class="mt-6 bg-blue-500 text-white font-semibold py-2 px-6 rounded-lg hover:bg-blue-600 transition duration-300">
+            📦 Book Order
+        </button>
+    }
+    else
+    {
+        <p class="text-red-500 font-semibold mt-6 text-lg">This food item is currently unavailable.</p>
+    }
+
+    <!-- Back Button -->
+    <a href="@Url.Action("Index", "Menu")"
+       class="inline-block mt-6 bg-gray-500 text-white font-semibold py-2 px-4 rounded-lg hover:bg-gray-600 transition duration-300">
+        ⬅️ Back to Menu
+    </a>
+</div>
+
+<!-- Success Message -->
+@if (TempData["SuccessMessage"] != null)
+{
+    <p class="text-green-500 mt-4 font-semibold text-lg">✅ @TempData["SuccessMessage"]</p>
+}
+
+<!-- Confirmation Modal -->
+<div id="confirmationModal" class="fixed inset-0 flex items-center justify-center bg-black bg-opacity-50 hidden">
+    <div class="bg-white rounded-lg shadow-lg p-6 max-w-sm w-full">
+        <h2 class="text-xl font-semibold mb-4">Confirm Your Order</h2>
+        <p class="text-gray-700">
+            Are you sure you want to book <strong class="text-blue-500">@Model.FoodName</strong> with quantity
+            <span id="confirmQuantity" class="font-bold">1</span> for $
+            <span id="confirmTotalPrice" class="font-bold">@Model.Price</span>?
+        </p>
+
+        <form method="post" action="@Url.Action("BookOrder", "Menu")">
+            <input type="hidden" name="foodId" value="@Model.FoodId" />
+            <input type="hidden" id="finalQuantity" name="quantity" value="1" />
+            <button type="submit" class="mt-4 bg-green-500 text-white font-semibold py-2 px-6 rounded-lg hover:bg-green-600">
+                ✅ Confirm Order
+            </button>
+            <button type="button" onclick="closeModal()" class="ml-4 bg-red-500 text-white font-semibold py-2 px-6 rounded-lg hover:bg-red-600">
+                ❌ Cancel
+            </button>
+        </form>
+    </div>
+</div>
+
+<!-- JavaScript Section -->
+<script>
+    const price = @Model.Price;
+    const quantityInput = document.getElementById('quantity');
+    const totalPriceSpan = document.getElementById('totalPrice');
+    const finalQuantity = document.getElementById('finalQuantity');
+    const confirmQuantity = document.getElementById('confirmQuantity');
+    const confirmTotalPrice = document.getElementById('confirmTotalPrice');
+
+    document.getElementById('increaseBtn').addEventListener('click', () => {
+        quantityInput.value = parseInt(quantityInput.value) + 1;
+        updatePrice();
+    });
+
+    document.getElementById('decreaseBtn').addEventListener('click', () => {
+        if (quantityInput.value > 1) {
+            quantityInput.value = parseInt(quantityInput.value) - 1;
+            updatePrice();
+        }
+    });
+
+    quantityInput.addEventListener('input', updatePrice);
+
+    function updatePrice() {
+        const quantity = Math.max(1, parseInt(quantityInput.value));
+        quantityInput.value = quantity;
+        finalQuantity.value = quantity;
+        totalPriceSpan.textContent = (price * quantity).toFixed(2);
+    }
+
+    // Modal Functions
+    function openModal() {
+        updatePrice();
+        confirmQuantity.textContent = quantityInput.value;
+        confirmTotalPrice.textContent = (price * parseInt(quantityInput.value)).toFixed(2);
+        document.getElementById('confirmationModal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+        document.getElementById('confirmationModal').classList.add('hidden');
+    }
+</script>

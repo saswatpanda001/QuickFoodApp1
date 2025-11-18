@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RestaurantApp.Views.Admin.UserBulkDeletionPage">
+    <ContentPage.Content>
+        <StackLayout Padding="10">
+            <!-- Home Button -->
+            <Button Text="🏠 Home" Clicked="OnHomeClicked" 
+                BackgroundColor="Transparent" TextColor="Blue" 
+                HorizontalOptions="Start" FontAttributes="Bold"/>
+
+            <!-- Header -->
+            <Label Text="🧑‍💼 Select Users to Delete:" FontSize="18" FontAttributes="Bold"/>
+
+            <!-- Select All Button -->
+            <Button Text="Select All" Clicked="OnSelectAllClicked" BackgroundColor="Green" TextColor="White"/>
+
+            <!-- Users List with Checkboxes -->
+            <CollectionView x:Name="UsersCollectionView"
+                         ItemsSource="{Binding Users}"
+                         SelectionMode="None">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <StackLayout Orientation="Horizontal" Padding="5">
+                            <CheckBox IsChecked="{Binding IsSelected, Mode=TwoWay}" />
+                            <Label Text="{Binding Username}" FontSize="16" VerticalOptions="Center"/>
+                        </StackLayout>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+            <!-- Delete Button -->
+            <Button Text="Delete Selected" Clicked="OnDeleteSelected" BackgroundColor="Red" TextColor="White"/>
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>

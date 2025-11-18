@@ -1,0 +1,62 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+    var latestOrders = ViewBag.LatestOrders as List<RestaurantWebApplication.Models.Order>;
+}
+
+<div class="container mx-auto p-8">
+    <h1 class="text-3xl font-bold mb-6">Welcome to Your Dashboard, @ViewBag.LoggedinUser.Username!</h1>
+
+    <!-- Dashboard Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+        <!-- Total Users Card -->
+        <div class="bg-blue-500 text-white p-6 rounded-lg shadow-lg">
+            <h2 class="text-2xl font-bold">Total Users</h2>
+            <p class="text-4xl">@ViewBag.TotalUsers</p>
+        </div>
+
+        <!-- Total Orders Card -->
+        <div class="bg-green-500 text-white p-6 rounded-lg shadow-lg">
+            <h2 class="text-2xl font-bold">Total Orders</h2>
+            <p class="text-4xl">@ViewBag.TotalOrders</p>
+        </div>
+
+        <!-- Profile Card -->
+        <div class="bg-yellow-500 text-white p-6 rounded-lg shadow-lg">
+            <h2 class="text-2xl font-bold">Your Profile</h2>
+            <p><strong>Username:</strong> @Model.Username</p>
+            <p><strong>Email:</strong> @Model.Email</p>
+            <p><strong>Role:</strong> @Model.Role</p>
+        </div>
+    </div>
+
+    <!-- Recent Orders Section -->
+    <h2 class="text-2xl font-bold mb-4">Recent Orders</h2>
+    @if (latestOrders != null && latestOrders.Any())
+    {
+        <table class="min-w-full bg-white border border-gray-200">
+            <thead class="bg-gray-800 text-white">
+                <tr>
+                    <th class="py-2 px-4">Order ID</th>
+                    <th class="py-2 px-4">User</th>
+                    <th class="py-2 px-4">Order Date</th>
+                    <th class="py-2 px-4">Total Amount</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var order in latestOrders)
+                {
+                    <tr class="border-b">
+                        <td class="py-2 px-4">@order.OrderId</td>
+                        <td class="py-2 px-4">@order.User.Username</td>
+                        <td class="py-2 px-4">@order.OrderDate.ToString("dd/MM/yyyy")</td>
+                        <td class="py-2 px-4">$@order.TotalPrice.ToString("0.00")</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <p>No recent orders found.</p>
+    }
+</div>

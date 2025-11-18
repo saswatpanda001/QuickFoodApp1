@@ -1,0 +1,41 @@
+﻿@{
+    ViewData["Title"] = "Admin Login";
+}
+
+<div class="min-h-screen flex items-center justify-center bg-gray-50">
+    <div class="bg-white shadow-lg rounded-lg p-8 w-full max-w-md">
+        <!-- Page Header -->
+        <h1 class="text-4xl font-bold text-gray-800 text-center mb-6">Admin Login</h1>
+
+        <!-- Error Message -->
+        @if (ViewBag.ErrorMessage != null)
+        {
+            <p class="text-red-500 text-center mb-4">@ViewBag.ErrorMessage</p>
+        }
+
+        <!-- Login Form -->
+        <form method="post" class="space-y-4">
+            <!-- Username Input -->
+            <div>
+                <label class="block text-gray-700 font-semibold mb-1">Email</label>
+                <input type="text" name="username" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-400 focus:outline-none" required />
+            </div>
+
+            <!-- Password Input -->
+            <div>
+                <label class="block text-gray-700 font-semibold mb-1">Password</label>
+                <input type="password" name="password" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-400 focus:outline-none" required />
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="w-full bg-blue-500 text-white font-semibold py-3 rounded-lg hover:bg-blue-600 transition duration-300">
+                Login as Admin
+            </button>
+        </form>
+
+        <!-- Back to Home Link -->
+        <div class="text-center mt-4">
+            <a href="/" class="text-blue-500 hover:underline">Back to Home</a>
+        </div>
+    </div>
+</div>

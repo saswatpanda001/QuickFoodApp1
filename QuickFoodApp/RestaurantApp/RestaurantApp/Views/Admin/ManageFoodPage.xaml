@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RestaurantApp.Views.Admin.ManageFoodPage">
+
+    <ContentPage.Content>
+        <StackLayout Padding="20" Spacing="20">
+
+            <!-- Header Section -->
+            <StackLayout Orientation="Horizontal" VerticalOptions="Start">
+                <Button Text="🏠 Home" 
+                        Clicked="OnHomeClicked" 
+                        BackgroundColor="Transparent" 
+                        TextColor="#007AFF"
+                        FontAttributes="Bold"/>
+                <Label Text="Manage Foods" 
+                       FontSize="28" 
+                       FontAttributes="Bold"
+                       HorizontalOptions="CenterAndExpand"
+                       TextColor="#333"/>
+            </StackLayout>
+
+            <!-- Add New Food Section -->
+            <Button Text="➕ Add New Food"
+                    Clicked="OnAddFoodClicked"
+                    BackgroundColor="#4CAF50"
+                    TextColor="White"
+                    CornerRadius="10"
+                    HeightRequest="50"
+                    FontSize="16"/>
+
+            <!-- Food List Section -->
+            <Label Text="Available Foods" 
+                   FontSize="20" 
+                   FontAttributes="Bold"
+                   TextColor="#555"/>
+
+            <ListView x:Name="FoodListView" HasUnevenRows="True" SeparatorVisibility="Default">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <ViewCell>
+                            <Frame CornerRadius="15"
+                                   Padding="15"
+                                   BackgroundColor="White"
+                                   Margin="0,5"
+                                   HasShadow="True">
+                                <StackLayout Spacing="10">
+
+                                    <!-- Food Name and Price -->
+                                    <StackLayout Orientation="Horizontal" HorizontalOptions="FillAndExpand">
+                                        <Label Text="{Binding FoodName}"
+                                               FontSize="18"
+                                               FontAttributes="Bold"
+                                               VerticalOptions="Center"
+                                               TextColor="#000"/>
+                                        <Label Text="{Binding Price, StringFormat='${0:F2}'}"
+                                               FontSize="16"
+                                               TextColor="#009688"
+                                               HorizontalOptions="EndAndExpand"
+                                               VerticalOptions="Center"/>
+                                    </StackLayout>
+
+                                    <!-- Description -->
+                                    <Label Text="{Binding Description}"
+                                           FontSize="14"
+                                           TextColor="#777"
+                                           LineBreakMode="WordWrap"/>
+
+                                    <!-- Buttons Section -->
+                                    <StackLayout Orientation="Horizontal" Spacing="10">
+                                        <Button Text="✏️ Edit"
+                                                BackgroundColor="#007AFF"
+                                                TextColor="White"
+                                                CornerRadius="10"
+                                                WidthRequest="80"
+                                                Clicked="OnEditClicked"/>
+
+                                        <Button Text="🗑️ Delete"
+                                                BackgroundColor="#FF5252"
+                                                TextColor="White"
+                                                CornerRadius="10"
+                                                WidthRequest="80"
+                                                Clicked="OnDeleteClicked"/>
+                                    </StackLayout>
+
+                                </StackLayout>
+                            </Frame>
+                        </ViewCell>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+
+        </StackLayout>
+    </ContentPage.Content>
+
+</ContentPage>

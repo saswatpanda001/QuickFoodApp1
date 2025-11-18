@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RestaurantApp.Views.Users.ProfilePage">
+    <ContentPage.Content>
+        <ScrollView>
+            <StackLayout Padding="20" Spacing="20" VerticalOptions="CenterAndExpand">
+                <!-- Home Button -->
+                <Button Text="🏠 Home" Clicked="OnHomeClicked"
+                        BackgroundColor="Transparent" TextColor="Blue"
+                        HorizontalOptions="Start" FontAttributes="Bold"/>
+
+                <!-- Profile Details Form -->
+                <Frame Padding="15" CornerRadius="15" BackgroundColor="White" HasShadow="True">
+                    <StackLayout Spacing="10">
+                        <Label Text="Full Name" FontSize="16" TextColor="#2C3E50"/>
+                        <Entry x:Name="NameEntry" Placeholder="Enter your name"/>
+
+                        <Label Text="Email" FontSize="16" TextColor="#2C3E50"/>
+                        <Entry x:Name="EmailEntry" Placeholder="Enter your email" Keyboard="Email"/>
+
+                        <Label Text="Phone" FontSize="16" TextColor="#2C3E50"/>
+                        <Label Text="Phone" FontSize="16" TextColor="#2C3E50"/>
+                        <Entry x:Name="PhoneEntry" Placeholder="Enter your phone number" Keyboard="Telephone"/>
+
+                  
+                    </StackLayout>
+                </Frame>
+
+                <!-- Action Buttons -->
+                <Button Text="Update Profile" BackgroundColor="#27AE60" TextColor="White"
+                        FontSize="18" CornerRadius="10" Clicked="OnUpdateClicked"/>
+                <Button Text="Logout" BackgroundColor="#E74C3C" TextColor="White"
+                        FontSize="18" CornerRadius="10" Clicked="OnLogoutClicked"/>
+            </StackLayout>
+        </ScrollView>
+    </ContentPage.Content>
+</ContentPage>

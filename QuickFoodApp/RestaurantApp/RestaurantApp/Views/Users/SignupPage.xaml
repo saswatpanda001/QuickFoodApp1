@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RestaurantApp.Views.Users.SignupPage">
+
+    <ContentPage.Content x:Class="RestaurantApp.Views.Users.SignupPage">
+        <StackLayout Padding="30" VerticalOptions="CenterAndExpand">
+
+            <Button Text="🏠 Home" Clicked="OnHomeClicked" 
+    BackgroundColor="Transparent" TextColor="Blue" 
+    HorizontalOptions="Start" FontAttributes="Bold"/>
+            
+
+            <Label Text="Create Account"
+               FontSize="28"
+               FontAttributes="Bold"
+               TextColor="#333"
+               HorizontalOptions="Center"/>
+
+            <!-- Inputs -->
+            <Entry x:Name="UsernameEntry" Placeholder="Username" FontSize="18" TextColor="#555"/>
+            <Entry x:Name="EmailEntry" Placeholder="Email" FontSize="18" TextColor="#555"/>
+            <Entry x:Name="PhoneEntry" Placeholder="Phone Number" FontSize="18" TextColor="#555"/>
+            <Entry x:Name="PasswordEntry" Placeholder="Password" IsPassword="True" FontSize="18" TextColor="#555"/>
+            <Entry x:Name="ConfirmPasswordEntry" Placeholder="Confirm Password" IsPassword="True" FontSize="18" TextColor="#555"/>
+
+            <!-- Sign Up Button -->
+            <Button Text="Sign Up"
+                FontSize="18"
+                BackgroundColor="#FF4500"
+                TextColor="White"
+                CornerRadius="25"
+                Clicked="OnSignUpClicked"/>
+
+            <!-- Back to Login -->
+            <Label Text="Already have an account? Login"
+       TextColor="#FF4500"
+       FontAttributes="Bold"
+       HorizontalOptions="Center">
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnLoginTapped"/>
+                </Label.GestureRecognizers>
+            </Label>
+
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>

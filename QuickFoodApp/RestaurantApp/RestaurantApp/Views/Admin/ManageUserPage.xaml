@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RestaurantApp.Views.Admin.ManageUserPage">
+
+    <ContentPage.Content>
+        <StackLayout Padding="20" Spacing="15">
+            <!-- Home Button -->
+            <Button Text="🏠 Home" Clicked="OnHomeClicked"
+                    BackgroundColor="Transparent" TextColor="Blue"
+                    HorizontalOptions="Start" FontAttributes="Bold"/>
+
+            <!-- Add New User Button -->
+            <Button Text="Add New User"
+                    BackgroundColor="#009688"
+                    TextColor="White"
+                    CornerRadius="10"
+                    HeightRequest="50"
+                    Clicked="OnAddNewUserClicked"/>
+
+            <!-- Users List -->
+            <ListView x:Name="UsersListView" SeparatorVisibility="None" HasUnevenRows="True">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <ViewCell>
+                            <Frame BackgroundColor="#F0F0F0"
+                                   CornerRadius="10"
+                                   Padding="10"
+                                   Margin="5"
+                                   HasShadow="True">
+                                <StackLayout>
+                                    <Label Text="{Binding Username}" FontSize="18" FontAttributes="Bold" TextColor="#333"/>
+                                    <Label Text="{Binding Email}" FontSize="14" TextColor="#666"/>
+                                    <Label Text="{Binding PhoneNumber}" FontSize="14" TextColor="#666"/>
+                                    <Label Text="{Binding Role}" FontSize="14" TextColor="#666"/>
+                                    <StackLayout Orientation="Horizontal" Spacing="10">
+                                        <Button Text="Edit" BackgroundColor="#3F51B5" TextColor="White"
+                                                CornerRadius="5" Clicked="OnEditUserClicked"
+                                                CommandParameter="{Binding UserId}"/>
+                                        <Button Text="Delete" BackgroundColor="#F44336" TextColor="White"
+                                                CornerRadius="5" Clicked="OnDeleteUserClicked"
+                                                CommandParameter="{Binding UserId}"/>
+                                    </StackLayout>
+                                </StackLayout>
+                            </Frame>
+                        </ViewCell>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+        </StackLayout>
+    </ContentPage.Content>
+    
+</ContentPage>

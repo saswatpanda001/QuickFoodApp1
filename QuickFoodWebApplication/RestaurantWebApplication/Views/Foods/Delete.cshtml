@@ -1,0 +1,61 @@
+﻿@model RestaurantWebApplication.Models.Food
+
+@{
+    ViewData["Title"] = "Delete Food";
+}
+
+<div class="container mx-auto px-4 py-12">
+    <!-- Page Title -->
+    <h1 class="text-5xl font-extrabold text-red-600 mb-8 text-center">Delete Food Item</h1>
+
+    <!-- Confirmation Message -->
+    <p class="text-lg text-gray-800 text-center mb-8">Are you sure you want to delete this food item?</p>
+
+    <!-- Food Details Section -->
+    <div class="max-w-xl mx-auto bg-white p-8 rounded-lg shadow-lg">
+        <h4 class="text-xl font-bold text-gray-700 mb-4">Food Details</h4>
+        <hr class="mb-6" />
+
+        <!-- Details Display -->
+        <dl class="space-y-4">
+            <div class="flex">
+            <dt class="w-1/3 font-semibold text-gray-600">Food Name:</dt>
+            <dd class="w-2/3 text-gray-800">@Html.DisplayFor(model => model.FoodName)</dd>
+    </div>
+    <div class="flex">
+        <dt class="w-1/3 font-semibold text-gray-600">Description:</dt>
+        <dd class="w-2/3 text-gray-800">@Html.DisplayFor(model => model.Description)</dd>
+    </div>
+    <div class="flex">
+        <dt class="w-1/3 font-semibold text-gray-600">Price ($):</dt>
+        <dd class="w-2/3 text-gray-800">$ @Html.DisplayFor(model => model.Price)</dd>
+    </div>
+    <div class="flex">
+        <dt class="w-1/3 font-semibold text-gray-600">Available:</dt>
+        <dd class="w-2/3 text-gray-800">
+            @if (Model.Available)
+            {
+                <span class="text-green-600 font-semibold">Yes</span>
+            }
+            else
+            {
+                <span class="text-red-600 font-semibold">No</span>
+            }
+        </dd>
+    </div>
+    </dl>
+
+    <!-- Delete Form Section -->
+    <form asp-action="Delete" class="mt-8">
+        <input type="hidden" asp-for="FoodId" />
+
+        <div class="flex space-x-4">
+            <!-- Delete Button -->
+            <input type="submit" value="Delete" class="bg-red-500 text-white py-2 px-6 rounded-lg hover:bg-red-600 transition cursor-pointer" />
+
+            <!-- Cancel Button -->
+            <a asp-action="Index" class="bg-gray-500 text-white py-2 px-6 rounded-lg hover:bg-gray-600 transition">Back to List</a>
+        </div>
+    </form>
+</div>
+</div>

@@ -1,0 +1,439 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\controllers\\foodscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\controllers\\foodscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\views\\accounts\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\views\\accounts\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\views\\menu\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\views\\menu\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\views\\menu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\views\\menu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\views\\menu\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\views\\menu\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\views\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\views\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\views\\orders\\bulkdelete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\views\\orders\\bulkdelete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\views\\foods\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\views\\foods\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\views\\foods\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\views\\foods\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\views\\foods\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\views\\foods\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\views\\foods\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\views\\foods\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\views\\foods\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\views\\foods\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\models\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\models\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\views\\accounts\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\views\\accounts\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\views\\accounts\\adminlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\views\\accounts\\adminlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodwebapplication\\restaurantwebapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FD5BE3AF-CCC3-4014-AC4D-A5AEF69EFA62}|RestaurantWebApplication\\RestaurantWebApplication.csproj|solutionrelative:restaurantwebapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 389,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "RestaurantWebApplication\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T02:11:03.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Signup.cshtml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Accounts\\Signup.cshtml",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Views\\Accounts\\Signup.cshtml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Accounts\\Signup.cshtml",
+              "RelativeToolTip": "RestaurantWebApplication\\Views\\Accounts\\Signup.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwCQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T01:36:44.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "RestaurantWebApplication\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T02:32:18.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountsController.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Controllers\\AccountsController.cs",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Controllers\\AccountsController.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Controllers\\AccountsController.cs",
+              "RelativeToolTip": "RestaurantWebApplication\\Controllers\\AccountsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T21:39:37.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Models\\User.cs",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Models\\User.cs",
+              "RelativeToolTip": "RestaurantWebApplication\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T01:35:37.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "RestaurantWebApplication\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwFMAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T01:35:50.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "RestaurantWebApplication\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T02:43:57.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Foods\\Create.cshtml",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Views\\Foods\\Create.cshtml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Foods\\Create.cshtml",
+              "RelativeToolTip": "RestaurantWebApplication\\Views\\Foods\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T02:18:41.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Foods\\Index.cshtml",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Views\\Foods\\Index.cshtml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Foods\\Index.cshtml",
+              "RelativeToolTip": "RestaurantWebApplication\\Views\\Foods\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACkAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T02:19:02.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Foods\\Edit.cshtml",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Views\\Foods\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Foods\\Edit.cshtml",
+              "RelativeToolTip": "RestaurantWebApplication\\Views\\Foods\\Edit.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACMAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T02:19:56.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Views\\Users\\Create.cshtml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "RestaurantWebApplication\\Views\\Users\\Create.cshtml",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAJgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T01:52:33.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Users\\Edit.cshtml",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Views\\Users\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Users\\Edit.cshtml",
+              "RelativeToolTip": "RestaurantWebApplication\\Views\\Users\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T02:17:34.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Foods\\Details.cshtml",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Views\\Foods\\Details.cshtml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Foods\\Details.cshtml",
+              "RelativeToolTip": "RestaurantWebApplication\\Views\\Foods\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T02:20:21.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FoodsController.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Controllers\\FoodsController.cs",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Controllers\\FoodsController.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Controllers\\FoodsController.cs",
+              "RelativeToolTip": "RestaurantWebApplication\\Controllers\\FoodsController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T02:10:05.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Foods\\Delete.cshtml",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Views\\Foods\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Foods\\Delete.cshtml",
+              "RelativeToolTip": "RestaurantWebApplication\\Views\\Foods\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T02:20:35.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BulkDelete.cshtml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Orders\\BulkDelete.cshtml",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Views\\Orders\\BulkDelete.cshtml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Orders\\BulkDelete.cshtml",
+              "RelativeToolTip": "RestaurantWebApplication\\Views\\Orders\\BulkDelete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T02:20:50.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Menu\\Details.cshtml",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Views\\Menu\\Details.cshtml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Menu\\Details.cshtml",
+              "RelativeToolTip": "RestaurantWebApplication\\Views\\Menu\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T02:31:53.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Menu\\Index.cshtml",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Views\\Menu\\Index.cshtml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Menu\\Index.cshtml",
+              "RelativeToolTip": "RestaurantWebApplication\\Views\\Menu\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T02:32:03.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Menu\\Orders.cshtml",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Views\\Menu\\Orders.cshtml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Menu\\Orders.cshtml",
+              "RelativeToolTip": "RestaurantWebApplication\\Views\\Menu\\Orders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T02:32:08.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Orders\\Create.cshtml",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Views\\Orders\\Create.cshtml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Orders\\Create.cshtml",
+              "RelativeToolTip": "RestaurantWebApplication\\Views\\Orders\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACkAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T02:20:58.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AdminDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Accounts\\AdminDashboard.cshtml",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Views\\Accounts\\AdminDashboard.cshtml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Accounts\\AdminDashboard.cshtml",
+              "RelativeToolTip": "RestaurantWebApplication\\Views\\Accounts\\AdminDashboard.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T02:10:40.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AdminLogin.cshtml",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Accounts\\AdminLogin.cshtml",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Views\\Accounts\\AdminLogin.cshtml",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Views\\Accounts\\AdminLogin.cshtml",
+              "RelativeToolTip": "RestaurantWebApplication\\Views\\Accounts\\AdminLogin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T02:08:13.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Food.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Models\\Food.cs",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Models\\Food.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Models\\Food.cs",
+              "RelativeToolTip": "RestaurantWebApplication\\Models\\Food.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T01:48:45.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Models\\Order.cs",
+              "RelativeToolTip": "RestaurantWebApplication\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T01:48:48.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Startup.cs",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\Startup.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\Startup.cs",
+              "RelativeToolTip": "RestaurantWebApplication\\Startup.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T21:37:35.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\appsettings.json",
+              "RelativeDocumentMoniker": "RestaurantWebApplication\\appsettings.json",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodWebApplication\\RestaurantWebApplication\\appsettings.json",
+              "RelativeToolTip": "RestaurantWebApplication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAACFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-16T21:36:12.774Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

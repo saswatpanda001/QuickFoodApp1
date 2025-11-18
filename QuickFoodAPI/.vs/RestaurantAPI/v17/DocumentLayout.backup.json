@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapi\\restaurantapi\\migrations\\20251117101025_fourth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|solutionrelative:restaurantapi\\migrations\\20251117101025_fourth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapi\\restaurantapi\\models\\restaurantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|solutionrelative:restaurantapi\\models\\restaurantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapi\\restaurantapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|solutionrelative:restaurantapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapi\\restaurantapi\\migrations\\20250324114200_second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|solutionrelative:restaurantapi\\migrations\\20250324114200_second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapi\\restaurantapi\\migrations\\restaurantdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|solutionrelative:restaurantapi\\migrations\\restaurantdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapi\\restaurantapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|solutionrelative:restaurantapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapi\\restaurantapi\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|solutionrelative:restaurantapi\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapi\\restaurantapi\\models\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|solutionrelative:restaurantapi\\models\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapi\\restaurantapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|solutionrelative:restaurantapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapi\\restaurantapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|solutionrelative:restaurantapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapi\\restaurantapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|solutionrelative:restaurantapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapi\\restaurantapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|solutionrelative:restaurantapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapi\\restaurantapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|solutionrelative:restaurantapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|c:\\users\\saswat\\desktop\\bb\\quickfoodapi\\restaurantapi\\migrations\\20251117100838_third.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AAD0208-9158-4FC7-BA2A-F43FAF463D8D}|RestaurantAPI\\RestaurantAPI.csproj|solutionrelative:restaurantapi\\migrations\\20251117100838_third.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251117101025_fourth.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Migrations\\20251117101025_fourth.cs",
+              "RelativeDocumentMoniker": "RestaurantAPI\\Migrations\\20251117101025_fourth.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Migrations\\20251117101025_fourth.cs",
+              "RelativeToolTip": "RestaurantAPI\\Migrations\\20251117101025_fourth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:10:25.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20251117100838_third.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Migrations\\20251117100838_third.cs",
+              "RelativeDocumentMoniker": "RestaurantAPI\\Migrations\\20251117100838_third.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Migrations\\20251117100838_third.cs",
+              "RelativeToolTip": "RestaurantAPI\\Migrations\\20251117100838_third.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:08:38.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20250324114200_Second.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Migrations\\20250324114200_Second.cs",
+              "RelativeDocumentMoniker": "RestaurantAPI\\Migrations\\20250324114200_Second.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Migrations\\20250324114200_Second.cs",
+              "RelativeToolTip": "RestaurantAPI\\Migrations\\20250324114200_Second.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:08:25.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RestaurantDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Migrations\\RestaurantDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "RestaurantAPI\\Migrations\\RestaurantDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Migrations\\RestaurantDbContextModelSnapshot.cs",
+              "RelativeToolTip": "RestaurantAPI\\Migrations\\RestaurantDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:08:12.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "RestaurantAPI\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Models\\Order.cs",
+              "RelativeToolTip": "RestaurantAPI\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T01:49:03.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Food.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Models\\Food.cs",
+              "RelativeDocumentMoniker": "RestaurantAPI\\Models\\Food.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Models\\Food.cs",
+              "RelativeToolTip": "RestaurantAPI\\Models\\Food.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T01:49:00.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "RestaurantAPI\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Models\\User.cs",
+              "RelativeToolTip": "RestaurantAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T01:48:57.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "RestaurantAPI\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "RestaurantAPI\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T01:40:34.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RestaurantDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Models\\RestaurantDbContext.cs",
+              "RelativeDocumentMoniker": "RestaurantAPI\\Models\\RestaurantDbContext.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Models\\RestaurantDbContext.cs",
+              "RelativeToolTip": "RestaurantAPI\\Models\\RestaurantDbContext.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAowDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T21:28:45.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Startup.cs",
+              "RelativeDocumentMoniker": "RestaurantAPI\\Startup.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Startup.cs",
+              "RelativeToolTip": "RestaurantAPI\\Startup.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:55:12.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "RestaurantAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "RestaurantAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-16T21:25:47.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "RestaurantAPI\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\appsettings.Development.json",
+              "RelativeToolTip": "RestaurantAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-16T21:25:14.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "RestaurantAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\appsettings.json",
+              "RelativeToolTip": "RestaurantAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-16T19:15:04.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Program.cs",
+              "RelativeDocumentMoniker": "RestaurantAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\saswat\\Desktop\\bb\\QuickFoodAPI\\RestaurantAPI\\Program.cs",
+              "RelativeToolTip": "RestaurantAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T19:14:50.48Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

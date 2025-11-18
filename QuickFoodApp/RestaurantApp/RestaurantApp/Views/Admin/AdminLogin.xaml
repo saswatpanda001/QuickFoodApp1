@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RestaurantApp.Views.Admin.AdminLogin">
+    <ContentPage.Content>
+        
+        <StackLayout Padding="30" VerticalOptions="CenterAndExpand">
+            
+            <Button Text="🏠 Home" Clicked="OnLogoutClicked" 
+BackgroundColor="Transparent" TextColor="Blue" 
+HorizontalOptions="Start" FontAttributes="Bold"/>
+
+            
+            <!-- Title -->
+            <Label Text="Admin Login!"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   TextColor="#333"
+                   HorizontalOptions="Center"
+                   Margin="0,20,0,10"/>
+
+            <!-- Username or Email Entry -->
+            <Entry x:Name="UsernameEntry"
+                   Placeholder="Email"
+                   FontSize="18"
+                   TextColor="#555"/>
+
+            <!-- Password Entry -->
+            <Entry x:Name="PasswordEntry"
+                   Placeholder="Password"
+                   IsPassword="True"
+                   FontSize="18"
+                   TextColor="#555"/>
+
+            <!-- Login Button -->
+            <Button Text="Login"
+                    FontSize="18"
+                    BackgroundColor="#FF4500"
+                    TextColor="White"
+                    CornerRadius="25"
+                    Clicked="OnLoginClicked"/>
+
+            <!-- Links for Signup and Forgot Password -->
+            <StackLayout Orientation="Horizontal" HorizontalOptions="Center" Margin="10">
+                <Label Text="Don't have an account?" TextColor="#555"/>
+                <Label Text="Sign Up"
+                       TextColor="#FF4500"
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center">
+                    <Label.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnSignUpTapped"/>
+                    </Label.GestureRecognizers>
+                </Label>
+            </StackLayout>
+
+            <Label Text="Forgot Password?"
+                   TextColor="#FF4500"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center">
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnForgotPasswordTapped"/>
+                </Label.GestureRecognizers>
+            </Label>
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>
